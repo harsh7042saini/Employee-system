@@ -1,5 +1,4 @@
-
-import User from "../model/user.model.js";
+import User from "../models/Employee.js";
 
 // CREATE USER LOGIC
 const createUser = async (req, res) => {

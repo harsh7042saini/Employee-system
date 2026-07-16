@@ -1,11 +1,16 @@
-const backendApiUrl = 'http://localhost:4000'
+const backendApiUrl = "http://localhost:5000/employees";
 
-const createuserapi = `${backendApiUrl}/createuser`
+const createuserapi = `${backendApiUrl}/createUser`;
 
-const getuserapi = `${backendApiUrl}/getuser`
+const getuserapi = `${backendApiUrl}/getUser`;
 
-const updateuserapi = `${backendApiUrl}/updateuser`
+const updateuserapi = `${backendApiUrl}/updateUser`;
 
-const deleteuserapi = `${backendApiUrl}/deleteuser`
+const deleteuserapi = `${backendApiUrl}/deleteUser`;
 
-export {createuserapi, getuserapi, updateuserapi, deleteuserapi}
+export {
+  createuserapi,
+  getuserapi,
+  updateuserapi,
+  deleteuserapi,
+};

@@ -1,13 +1,12 @@
-import React, { useEffect, useState } from "react";
+import  { useEffect, useState } from "react";
 
 import axios from "axios";
 import {
-    createuserapi,
-    deleteuserapi,
-    getuserapi,
-    updateuserapi,
-} from "../service/api";
-
+  createuserapi,
+  deleteuserapi,
+  getuserapi,
+  updateuserapi,
+} from "../services/api.js";
 import Swal from "sweetalert2";
 
 const EmployeeCards = () => {
@@ -37,7 +36,9 @@ const EmployeeCards = () => {
     }
 
     useEffect(() => {
-        getUserData();
+        (async () => {
+            await getUserData();
+        })();
     }, []);
 
     function changeHandler(e) {
